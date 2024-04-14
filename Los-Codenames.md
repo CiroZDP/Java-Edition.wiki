@@ -3,9 +3,9 @@ Mientras que nosotros, los mortales, decimos *"la version 24r01"*, pero los desa
 
 ### Listas de codenames que se han usado en este proyecto:
 - Pillars *(Prototipo)*
-- ByeSingleton *(2da remodelación de código)*
+- ByeSingleton *(1ra remodelación de código)*
 - Starway (24r06)
-- StyleFML *(3ra remodelación de código)*
+- StyleFML *(2da remodelación de código)*
 
 ## Pillars
 Este fue el nombre que se le dió a las primeras versiones de este proyecto. Que tenían un código fuente poco escalable y que no habían tenido ninguna remodelación.
