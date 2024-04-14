@@ -3,7 +3,7 @@ Soy, y era, un gran fanático de este juego. Entonces un día decidí hacer un p
 
 Para mi yo del pasado, tener un proyecto de la magnitud que está ahora mismo, ya era suficiente para complacerme.
 
-Pero como soy una persona constante, logré ir mejorando este proyecto.
+Pero como soy una persona constante, logré ir mejorando este proyecto e ir aumentando mis expectativas.
 
 ## ¿Por cuántos cambios de código ha pasado?
 Este proyecto ha pasado por dos cambios de código:
