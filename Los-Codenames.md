@@ -11,7 +11,7 @@ Mientras que nosotros, los mortales, decimos *"la version 24r01"*, pero los desa
 Este fue el nombre que se le dió a las primeras versiones de este proyecto. Que tenían un código fuente poco escalable y que no habían tenido ninguna remodelación.
 
 ## ByeSingleton
-Este nombre se usó para denominar a las versiones con las que ya no se usaban *el paradigma de programación Singleton* con tanta frecuencia. Y, también, que habían implementado la **Primera Remodelación de Código**
+Este nombre se usó para denominar a las versiones con las que ya no se usaban *el paradigma de programación Singleton* con tanta frecuencia. Y, también, que habían implementado la **Primera Remodelación de Código**.
 
 ## Starway
 Este fue el nombre para la versión 24r06.
