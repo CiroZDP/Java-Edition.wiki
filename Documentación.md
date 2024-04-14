@@ -1,4 +1,3 @@
-# Documentación de Java
 La documentación todavía no está completa y se
 está produciendo. De por mientras, te podemos regalar
 un vistazo al Árbol de archivos.
