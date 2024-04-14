@@ -1,4 +1,4 @@
-## ¿Por qué lo creé?
+## ¿Por qué creé este juego?
 Soy, y era, un gran fanático de este juego. Entonces un día decidí hacer un proyecto *un poco ambicioso* pero que me cambiaría la vida más tarde.
 
 Para mi yo del pasado, tener un proyecto de la magnitud que está ahora mismo, ya era suficiente para complacerme.
