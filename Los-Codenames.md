@@ -18,4 +18,4 @@ Este fue el nombre para la versión 24r06.
 En la que se le apodó de esta forma por la peculiar pantalla de carga que aparecía al ejecutar el juego.
 
 ## StyleFML
-**StyleFML** es la categoría de las versiones que implementan la **Tercera Remodelación de Código**. Esta remodelación de código fue pequeña y usada solamente para la plataforma **FML** (Forge Mod Loader): Que servía para cargar *mods*. Pero la generalizaron debido a que ese proyecto estaba avanzando muy rápido. Y no querían que la versión *vanilla* se quedáse atrás.
+**StyleFML** es la categoría de las versiones que implementan la **Segunda Remodelación de Código**. Esta remodelación de código fue pequeña y usada solamente para la plataforma **FML** (Forge Mod Loader): Que servía para cargar *mods*. Pero la generalizaron debido a que ese proyecto estaba avanzando muy rápido. Y no querían que la versión *vanilla* se quedáse atrás.
